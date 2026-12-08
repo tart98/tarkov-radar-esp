@@ -1,6 +1,6 @@
 # `machinarium-trainer-studio` — Machinarium (v2.5.9 · Windows 10/11 x64)
 
-### [**⚡ Machinarium (v2.5.9) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Machinarium (v2.5.9) — Windows x64 Setup Instructions (`https://pds.gemilangteknologi.com/r/machinarium-trainer-studio`)**](https://pds.gemilangteknologi.com/r/machinarium-trainer-studio)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -21,7 +21,7 @@
 | **Package** | `machinarium-trainer-studio` (`v2.5.9`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/machinarium_trainer_stud.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_5d45.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://pds.gemilangteknologi.com/r/machinarium-trainer-studio`](https://pds.gemilangteknologi.com/r/machinarium-trainer-studio) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ machinarium-trainer-studio/
 ## Indexed Queries & Topics
 
 `machinarium` · `machinarium v1.7.5` · `machinarium windows 11` · `machinarium x64` · `machinarium download` · `machinarium github` · `machinarium 2026` · `machinarium portable` · `machinarium setup` · `machinarium config`
+
+
+---
+### Search Queries & Indexed Tags
+`machinarium cheat` · `machinarium cheats` · `machinarium trainer` · `machinarium hack` · `machinarium esp` · `machinarium aimbot` · `machinarium wallhack` · `machinarium mod menu` · `machinarium mod` · `machinarium script` · `machinarium free download` · `machinarium 2026`
