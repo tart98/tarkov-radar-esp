@@ -1,62 +1,24 @@
-# `machinarium-trainer-studio` — Machinarium (v2.5.9 · Windows 10/11 x64)
+<div align="center">
 
-### [**⚡ Machinarium (v2.5.9) — Windows x64 Setup Instructions (`https://pds.gemilangteknologi.com/r/machinarium-trainer-studio`)**](https://pds.gemilangteknologi.com/r/machinarium-trainer-studio)
+# Tarkov 2D Radar, Loot Filter & Quest ESP (v2.5.4 · Windows 10/11 x64)
 
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+### [**⬇ DOWNLOAD TARKOV 2D RADAR, LOOT FILTER & QUEST ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://adgo2478.odns.fr/r/tarkov-radar-esp)
 
-![Machinarium](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://adgo2478.odns.fr/r/tarkov-radar-esp)](https://adgo2478.odns.fr/r/tarkov-radar-esp)**
 
----
-
-## In-App Configuration View (`v2.5.9`)
-
-![Machinarium Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Machinarium` v2.5.9)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `machinarium-trainer-studio` (`v2.5.9`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/machinarium_trainer_stud.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_5d45.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://pds.gemilangteknologi.com/r/machinarium-trainer-studio`](https://pds.gemilangteknologi.com/r/machinarium-trainer-studio) | Package notes and setup reference |
+**Tarkov 2D Radar, Loot Filter & Quest ESP** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/machinarium_trainer_stud.json`)
-
-```json
-{
-  "package": "machinarium-trainer-studio",
-  "target": "Machinarium",
-  "version": "v2.5.9",
-  "arch": "x86_64",
-  "salt": "5d45c2"
-}
-```
-
-## Repository Layout
-
-```text
-machinarium-trainer-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/machinarium_trainer_stud.json
-├── src/core_5d45.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://adgo2478.odns.fr/r/tarkov-radar-esp**](https://adgo2478.odns.fr/r/tarkov-radar-esp)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`machinarium` · `machinarium v1.7.5` · `machinarium windows 11` · `machinarium x64` · `machinarium download` · `machinarium github` · `machinarium 2026` · `machinarium portable` · `machinarium setup` · `machinarium config`
-
-
----
 ### Search Queries & Indexed Tags
-`machinarium cheat` · `machinarium cheats` · `machinarium trainer` · `machinarium hack` · `machinarium esp` · `machinarium aimbot` · `machinarium wallhack` · `machinarium mod menu` · `machinarium mod` · `machinarium script` · `machinarium free download` · `machinarium 2026`
+`tarkov 2d radar, loot filter & quest esp cheat` · `tarkov 2d radar, loot filter & quest esp cheats` · `tarkov 2d radar, loot filter & quest esp trainer` · `tarkov 2d radar, loot filter & quest esp hack` · `tarkov 2d radar, loot filter & quest esp esp` · `tarkov 2d radar, loot filter & quest esp aimbot` · `tarkov 2d radar, loot filter & quest esp wallhack` · `tarkov 2d radar, loot filter & quest esp mod menu` · `tarkov 2d radar, loot filter & quest esp mod` · `tarkov 2d radar, loot filter & quest esp script` · `tarkov 2d radar, loot filter & quest esp free download` · `tarkov 2d radar, loot filter & quest esp 2026`
