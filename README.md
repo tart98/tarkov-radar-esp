@@ -2,9 +2,9 @@
 
 # Tarkov 2D Radar, Loot Filter & Quest ESP (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD TARKOV 2D RADAR, LOOT FILTER & QUEST ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://afmotorsrent.it/r/tarkov-radar-esp)
+### [**⬇ DOWNLOAD TARKOV 2D RADAR, LOOT FILTER & QUEST ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://denspaulelectric.com/r/tarkov-radar-esp)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://afmotorsrent.it/r/tarkov-radar-esp)](https://afmotorsrent.it/r/tarkov-radar-esp)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://denspaulelectric.com/r/tarkov-radar-esp)](https://denspaulelectric.com/r/tarkov-radar-esp)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Tarkov 2D Radar, Loot Filter & Quest ESP** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://afmotorsrent.it/r/tarkov-radar-esp**](https://afmotorsrent.it/r/tarkov-radar-esp)
+- **Direct Download & Setup Portal:** [**https://denspaulelectric.com/r/tarkov-radar-esp**](https://denspaulelectric.com/r/tarkov-radar-esp)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
